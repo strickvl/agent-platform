@@ -93,6 +93,7 @@ Deep dives into specific platform capabilities and use cases.
 *  [Intro to Agentic Vision](https://github.com/GoogleCloudPlatform/generative-ai/blob/main/gemini/code-execution/intro_agentic_vision.ipynb)
 *   [Intro to Context Caching](https://github.com/GoogleCloudPlatform/generative-ai/blob/main/gemini/context-caching/intro_context_caching.ipynb)
 *   [Intro to Live API](https://github.com/GoogleCloudPlatform/generative-ai/blob/main/gemini/multimodal-live-api/live_api_quickstart.ipynb)
+*   [Gemini by Example](https://geminibyexample.com) (Community) — Annotated Python examples for the `google-genai` SDK and Interactions API
 
 ### Specialized Use Cases
 
